@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bank Login</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="login-container">
+    <h1>MyBank</h1>
+    <form class="login-form">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" placeholder="••••••••" required>
+      
+      <button type="submit">Login</button>
+    </form>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Welcome, Jane Doe</h1>
+  </header>
+
+  <main class="dashboard-container">
+    <section class="account-overview">
+      <h2>Account Balance</h2>
+      <p>Available Balance: <span class="balance">$5,000.00</span></p>
+    </section>
+
+    <section class="transactions">
+      <h2>Transaction History</h2>
+      <table>
+        <thead>
+          <tr><th>Date</th><th>Description</th><th>Amount</th><th>Balance</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2025-08-01</td>
+            <td>Salary Deposit</td>
+            <td style="color:green;">+ $3,000.00</td>
+            <td>$5,000.00</td>
+          </tr>
+          <tr>
+            <td>2025-07-29</td>
+            <td>Coffee Shop</td>
+            <td style="color:red;">- $4.50</td>
+            <td>$2,000.00</td>
+          </tr>
+          <tr>
+            <td>2025-07-28</td>
+            <td>Grocery Store</td>
+            <td style="color:red;">- $76.20</td>
+            <td>$2,004.50</td>
+          </tr>
+          <!-- More sample rows can be added here -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>/* CSS Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f4f7;
+  color: #333;
+  line-height: 1.4;
+}
+
+/* Container centering */
+.container {
+  width: 100%;
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Login Page Styles */
+.login-container {
+  width: 100%;
+  max-width: 300px;
+  margin: 80px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.login-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.login-form label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+.login-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.login-form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #3b82f6; /* blue accent */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.login-form button:hover {
+  background-color: #2563eb;
+}
+
+/* Dashboard Styles */
+header {
+  background-color: #3b82f6;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+.dashboard-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 10px;
+}
+.account-overview {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.account-overview h2 {
+  margin-bottom: 10px;
+}
+.balance {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #10b981; /* green */
+}
+
+/* Table Styles */
+.transactions table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.transactions th, .transactions td {
+  padding: 12px 8px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+.transactions th {
+  background-color: #e5e7eb; /* light grey */
+}
+.transactions tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+/* Responsive table: scroll on small screens */
+.transactions table {
+  display: block;
+  overflow-x: auto;
+}
+
+/* Small-screen tweaks */
+@media (max-width: 600px) {
+  .dashboard-container {
+    padding: 0 5px;
+  }
+  .account-overview, .transactions {
+    padding: 15px;
+  }
+}
